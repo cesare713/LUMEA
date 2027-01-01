@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repose 컬렉션</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Noto+Serif+KR:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<div style="background: var(--color-bg-default); color: #2B2825; font-family: 'Pretendard', system-ui, sans-serif; font-variant-numeric: lining-nums; font-size: 17px; line-height: 1.8">
+
+<header class="site-header" style="--ink: #2B2825; --ink-solid: #4A3728; position: sticky; top: 0; z-index: 20; height: 76px; margin-bottom: -76px; transition: background .3s, color .3s">
+<div class="bar" style="height: 76px; max-width: 1440px; margin: 0 auto; padding: 0 80px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<a href="index.html" style="color: inherit; font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600; line-height: 44px">Repose</a>
+<nav class="desk" aria-label="주 메뉴" style="display: flex; align-items: center; gap: 40px; font-size: 15px">
+<a href="story.html" style="color: inherit; line-height: 44px">Story</a>
+<a href="collections.html" aria-current="page" style="color: inherit; line-height: 44px; text-decoration: underline; text-decoration-color: #A8844F; text-underline-offset: 8px">Collections</a>
+<a href="visit.html" style="color: inherit; line-height: 44px">Visit</a>
+<a class="btn" href="visit.html" style="background: #A8844F; color: #1F1B18; font-weight: 600; line-height: 44px; padding: 0 20px">Book a Visit</a>
+</nav>
+<button class="mob" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobile-menu" style="width: 44px; height: 44px; padding: 0; border: 0; background: none; color: inherit; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h18M3 16h18"></path></svg></button>
+</div>
+<nav id="mobile-menu" class="mob" hidden aria-label="모바일 메뉴" style="flex-direction: column; background: var(--color-bg-default); padding: 8px 20px 24px; font-size: 20px">
+<a href="story.html" style="color: #4A3728; line-height: 52px">Story</a>
+<a href="collections.html" style="color: #4A3728; line-height: 52px">Collections</a>
+<a href="visit.html" style="color: #4A3728; line-height: 52px">Visit</a>
+</nav>
+</header>
+
+<main>
+<section style="position: relative; height: max(640px, 56.25vw); overflow: hidden; background: #6B5644; color: #2B2825; text-align: center">
+<img src="assets/images/three-chairs.jpg" alt="나란히 놓인 세 가지 컬렉션의 의자" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%">
+<div style="position: absolute; left: 20px; right: 20px; top: max(100px, 7.4vw)">
+<p style="margin: 0 0 10px; font-size: 12px; font-weight: 600; letter-spacing: .2em">COLLECTIONS</p>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: clamp(38px, 5vw, 96px); line-height: 1.3; letter-spacing: -.02em; color: #4A3728; text-wrap: balance">하루의 시간에 맞춘 세 가지 의자</h1>
+</div>
+<a class="desk" href="#next" style="position: absolute; right: 80px; bottom: 44px; font-size: 14px; line-height: 44px; display: flex; align-items: center; gap: 12px; color: #2B2825">Scroll <svg width="14" height="32" viewBox="0 0 14 32" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 1v29M1 24l6 6 6-6"></path></svg></a>
+</section>
+<div id="next" style="scroll-margin-top: 76px"></div>
+
+<section class="pad" style="padding: 112px 80px 56px; background: var(--color-bg-default); color: #2B2825; scroll-margin-top: 76px">
+<div style="max-width: 980px; margin: 0 auto">
+<p style="margin: 0; text-align: center; font-size: 20px; text-wrap: balance">아침의 식탁에서 깊은 밤의 거실까지,<br> 머무는 방식에 따라 고른 세 가지 컬렉션입니다.</p>
+</div>
+</section>
+
+<nav aria-label="컬렉션 바로가기" style="position: sticky; top: 76px; z-index: 10; display: flex; justify-content: center; gap: 8px; background: var(--color-bg-default); border-bottom: 1px solid #B8A99A"><a href="#calm" style="padding: 0 28px; line-height: 60px; color: #4A3728; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: 24px">Calm</a><a href="#cradle" style="padding: 0 28px; line-height: 60px; color: #4A3728; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: 24px">Cradle</a><a href="#hush" style="padding: 0 28px; line-height: 60px; color: #4A3728; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: 24px">Hush</a></nav>
+
+<section class="pad" style="padding: 112px 80px; background: #EDE5D8; color: #2B2825; scroll-margin-top: 76px">
+<div style="max-width: 1280px; margin: 0 auto">
+<div class="two" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 0">
+<div style="text-align: center; padding: 0 16px"><h2 style="margin: 0 0 12px; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: clamp(48px, 5vw, 72px); line-height: 1.1; color: #4A3728">Calm</h2><p style="margin: 0">차분하고 고요한 마음</p></div>
+<div style="text-align: center; padding: 0 16px; border-left: 1px solid #B8A99A; border-right: 1px solid #B8A99A"><h2 style="margin: 0 0 12px; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: clamp(48px, 5vw, 72px); line-height: 1.1; color: #4A3728">Cradle</h2><p style="margin: 0">요람처럼 감싸 안는 품</p></div>
+<div style="text-align: center; padding: 0 16px"><h2 style="margin: 0 0 12px; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: clamp(48px, 5vw, 72px); line-height: 1.1; color: #4A3728">Hush</h2><p style="margin: 0">소리마저 가라앉는 고요</p></div>
+</div>
+</div>
+</section>
+
+<section id="calm" class="two" style="display: grid; grid-template-columns: 5fr 6fr; background: var(--color-bg-default); color: #2B2825; scroll-margin-top: 136px">
+<img src="assets/images/calm-dining.jpg" loading="lazy" alt="식탁 옆에 놓인 Calm 다이닝 체어" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover">
+<div class="cell" style="padding: 80px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 20px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .2em; color: #77592F">01 · CALM</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: clamp(30px, 3.1vw, 44px); line-height: 1.35; color: #4A3728; text-wrap: balance">차분하게 집중하는 시간.</h2>
+<p style="margin: 0">식탁과 서재에서 허리를 편안하게 받쳐 줍니다.</p>
+<dl style="margin: 8px 0; width: 100%; max-width: 480px"><div style="display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid #B8A99A"><dt style="color: #77592F; font-weight: 600">추천 공간</dt><dd style="margin: 0; word-break: keep-all">식탁, 서재</dd></div><div style="display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid #B8A99A"><dt style="color: #77592F; font-weight: 600">프레임</dt><dd style="margin: 0; word-break: keep-all">물푸레나무</dd></div><div style="display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid #B8A99A"><dt style="color: #77592F; font-weight: 600">직물</dt><dd style="margin: 0; word-break: keep-all">샌드 리넨</dd></div><div style="display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid #B8A99A"><dt style="color: #77592F; font-weight: 600">라인업</dt><dd style="margin: 0; word-break: keep-all">Calm Dining Chair, Calm Study Chair</dd></div></dl>
+<a class="btn" href="visit.html?want=Calm" style="display: inline-block; background: #A8844F; color: #1F1B18; font-weight: 600; line-height: 52px; padding: 0 28px">Try It in Showroom</a>
+</div>
+</section>
+
+<section id="cradle" class="two" style="display: grid; grid-template-columns: 6fr 5fr; background: #EDE5D8; color: #2B2825; scroll-margin-top: 136px">
+<div class="cell" style="padding: 80px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 20px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .2em; color: #77592F">02 · CRADLE</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: clamp(30px, 3.1vw, 44px); line-height: 1.35; color: #4A3728; text-wrap: balance">요람 같은 휴식.</h2>
+<p style="margin: 0">등과 팔을 감싸는 곡선으로 몸을 맡길 수 있습니다.</p>
+<dl style="margin: 8px 0; width: 100%; max-width: 480px"><div style="display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid #B8A99A"><dt style="color: #77592F; font-weight: 600">추천 공간</dt><dd style="margin: 0; word-break: keep-all">거실, 침실 코너</dd></div><div style="display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid #B8A99A"><dt style="color: #77592F; font-weight: 600">프레임</dt><dd style="margin: 0; word-break: keep-all">호두나무</dd></div><div style="display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid #B8A99A"><dt style="color: #77592F; font-weight: 600">직물</dt><dd style="margin: 0; word-break: keep-all">아이보리 바우클레</dd></div><div style="display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid #B8A99A"><dt style="color: #77592F; font-weight: 600">라인업</dt><dd style="margin: 0; word-break: keep-all">Cradle Lounge Chair, Armchair, Ottoman</dd></div></dl>
+<a class="btn" href="cradle.html" style="display: inline-block; background: #A8844F; color: #1F1B18; font-weight: 600; line-height: 52px; padding: 0 28px">View Collection</a>
+</div>
+<img class="first" src="assets/images/cradle-window.jpg" loading="lazy" alt="햇살 드는 창가의 Cradle 라운지 체어" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover">
+</section>
+
+<section id="hush" class="two" style="display: grid; grid-template-columns: 5fr 6fr; background: var(--color-bg-default); color: #2B2825; scroll-margin-top: 136px">
+<img src="assets/images/hush-evening.jpg" loading="lazy" alt="저녁 조명 아래의 Hush 안락 의자와 오토만" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover">
+<div class="cell" style="padding: 80px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 20px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .2em; color: #77592F">03 · HUSH</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: clamp(30px, 3.1vw, 44px); line-height: 1.35; color: #4A3728; text-wrap: balance">고요한 저녁.</h2>
+<p style="margin: 0">낮고 깊게 앉아 하루의 긴장을 내려놓습니다.</p>
+<dl style="margin: 8px 0; width: 100%; max-width: 480px"><div style="display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid #B8A99A"><dt style="color: #77592F; font-weight: 600">추천 공간</dt><dd style="margin: 0; word-break: keep-all">거실, 휴식 공간</dd></div><div style="display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid #B8A99A"><dt style="color: #77592F; font-weight: 600">프레임</dt><dd style="margin: 0; word-break: keep-all">호두나무</dd></div><div style="display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid #B8A99A"><dt style="color: #77592F; font-weight: 600">직물</dt><dd style="margin: 0; word-break: keep-all">모카 소프트 패브릭</dd></div><div style="display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid #B8A99A"><dt style="color: #77592F; font-weight: 600">라인업</dt><dd style="margin: 0; word-break: keep-all">Hush Armchair, Hush Ottoman</dd></div></dl>
+<a class="btn" href="visit.html?want=Hush" style="display: inline-block; background: #A8844F; color: #1F1B18; font-weight: 600; line-height: 52px; padding: 0 28px">Try It in Showroom</a>
+</div>
+</section>
+
+<section class="pad" style="padding: 80px; background: #EDE5D8; color: #2B2825; scroll-margin-top: 76px">
+<div style="max-width: 1280px; margin: 0 auto">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: clamp(30px, 3.1vw, 44px); line-height: 1.35; color: #4A3728; text-wrap: balance">한눈에 비교</h2><div style="height: 40px"></div><div tabindex="0" role="region" aria-label="표" style="overflow-x: auto"><table class="cmp" style="width: 100%; min-width: 720px; border-collapse: separate; border-spacing: 0">
+<thead><tr><th scope="col" style="width: 16%; padding: 18px 20px; text-align: left; background: #4A3728; color: #F7F3EC; border-right: 1px solid #4A3728; font-weight: 600">구분</th><th scope="col" style="width: 28.0%; padding: 18px 20px; text-align: left; background: #4A3728; color: #F7F3EC; border-right: 1px solid #4A3728; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: 24px; line-height: 1.3">Calm</th><th scope="col" style="width: 28.0%; padding: 18px 20px; text-align: left; background: #4A3728; color: #F7F3EC; border-right: 1px solid #4A3728; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: 24px; line-height: 1.3">Cradle</th><th scope="col" style="width: 28.0%; padding: 18px 20px; text-align: left; background: #4A3728; color: #F7F3EC; border-right: 1px solid #4A3728; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: 24px; line-height: 1.3">Hush</th></tr></thead>
+<tbody>
+<tr><th scope="row" style="padding: 18px 20px; text-align: left; vertical-align: top; font-weight: 600; color: #4A3728; border-bottom: 1px solid #B8A99A">앉음새</th><td style="padding: 18px 20px; vertical-align: top; word-break: keep-all; border-bottom: 1px solid #B8A99A">곧고 가볍게</td><td style="padding: 18px 20px; vertical-align: top; word-break: keep-all; border-bottom: 1px solid #B8A99A">감싸듯 깊게</td><td style="padding: 18px 20px; vertical-align: top; word-break: keep-all; border-bottom: 1px solid #B8A99A">낮고 아주 깊게</td></tr>
+<tr><th scope="row" style="padding: 18px 20px; text-align: left; vertical-align: top; font-weight: 600; color: #4A3728; border-bottom: 1px solid #B8A99A">추천 공간</th><td style="padding: 18px 20px; vertical-align: top; word-break: keep-all; border-bottom: 1px solid #B8A99A">식탁·서재</td><td style="padding: 18px 20px; vertical-align: top; word-break: keep-all; border-bottom: 1px solid #B8A99A">거실·침실</td><td style="padding: 18px 20px; vertical-align: top; word-break: keep-all; border-bottom: 1px solid #B8A99A">휴식 공간</td></tr>
+<tr><th scope="row" style="padding: 18px 20px; text-align: left; vertical-align: top; font-weight: 600; color: #4A3728; border-bottom: 1px solid #B8A99A">프레임</th><td style="padding: 18px 20px; vertical-align: top; word-break: keep-all; border-bottom: 1px solid #B8A99A">물푸레</td><td style="padding: 18px 20px; vertical-align: top; word-break: keep-all; border-bottom: 1px solid #B8A99A">호두</td><td style="padding: 18px 20px; vertical-align: top; word-break: keep-all; border-bottom: 1px solid #B8A99A">호두</td></tr>
+<tr><th scope="row" style="padding: 18px 20px; text-align: left; vertical-align: top; font-weight: 600; color: #4A3728; border-bottom: 1px solid #B8A99A">이런 분께</th><td style="padding: 18px 20px; vertical-align: top; word-break: keep-all; border-bottom: 1px solid #B8A99A">오래 앉아 일하고 식사하는 분</td><td style="padding: 18px 20px; vertical-align: top; word-break: keep-all; border-bottom: 1px solid #B8A99A">책과 음악을 즐기는 분</td><td style="padding: 18px 20px; vertical-align: top; word-break: keep-all; border-bottom: 1px solid #B8A99A">하루를 마무리하는 자리를 찾는 분</td></tr>
+</tbody>
+</table></div>
+</div>
+</section>
+
+<section class="pad" style="padding: 80px; background: var(--color-bg-default); color: #2B2825; scroll-margin-top: 76px">
+<div style="max-width: 1280px; margin: 0 auto">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: clamp(30px, 3.1vw, 44px); line-height: 1.35; color: #4A3728; text-wrap: balance">공간별 제안</h2><div style="height: 40px"></div><div class="swipe" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid #B8A99A; border-bottom: 1px solid #B8A99A">
+<a class="pick" href="#calm" style="display: flex; flex-direction: column; gap: 12px; padding: 40px 32px; color: #2B2825; background: transparent"><h3 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: 26px; line-height: 1.35; color: #4A3728">식탁 옆</h3><p style="margin: 0">아침 식사와 일을 함께 하는 자리</p><span style="margin-top: auto; padding-top: 32px; font-weight: 600; color: #77592F">→ Calm</span></a>
+<a class="pick" href="#cradle" style="display: flex; flex-direction: column; gap: 12px; padding: 40px 32px; color: #2B2825; background: transparent"><h3 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: 26px; line-height: 1.35; color: #4A3728">창가</h3><p style="margin: 0">책을 펼치고 오래 머무는 자리</p><span style="margin-top: auto; padding-top: 32px; font-weight: 600; color: #77592F">→ Cradle</span></a>
+<a class="pick" href="#hush" style="display: flex; flex-direction: column; gap: 12px; padding: 40px 32px; color: #2B2825; background: transparent"><h3 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: 26px; line-height: 1.35; color: #4A3728">거실 구석</h3><p style="margin: 0">불을 낮추고 하루를 마무리하는 자리</p><span style="margin-top: auto; padding-top: 32px; font-weight: 600; color: #77592F">→ Hush</span></a>
+</div>
+</div>
+</section>
+
+<section class="pad" style="padding: 80px; background: #EDE5D8; color: #2B2825; scroll-margin-top: 76px">
+<div style="max-width: 1280px; margin: 0 auto">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: clamp(30px, 3.1vw, 44px); line-height: 1.35; color: #4A3728; text-wrap: balance">어떤 의자가 맞을까요?</h2><div style="height: 40px"></div><div class="swipe" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px">
+<a class="pick" href="#calm" style="display: flex; flex-direction: column; gap: 12px; padding: 40px 32px; color: #2B2825; background: var(--color-bg-default)"><h3 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: 26px; line-height: 1.35; color: #4A3728">식탁이나 책상에서 오래 앉는다면</h3><span style="margin-top: auto; padding-top: 32px; font-weight: 600; color: #77592F">→ Calm</span></a>
+<a class="pick" href="#cradle" style="display: flex; flex-direction: column; gap: 12px; padding: 40px 32px; color: #2B2825; background: var(--color-bg-default)"><h3 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: 26px; line-height: 1.35; color: #4A3728">책을 읽고 쉬는 시간이 길다면</h3><span style="margin-top: auto; padding-top: 32px; font-weight: 600; color: #77592F">→ Cradle</span></a>
+<a class="pick" href="#hush" style="display: flex; flex-direction: column; gap: 12px; padding: 40px 32px; color: #2B2825; background: var(--color-bg-default)"><h3 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: 26px; line-height: 1.35; color: #4A3728">하루를 마무리하는 자리를 찾는다면</h3><span style="margin-top: auto; padding-top: 32px; font-weight: 600; color: #77592F">→ Hush</span></a>
+</div><p style="margin: 0; padding-top: 32px">고민된다면 쇼룸에서 함께 골라 드립니다.</p>
+</div>
+</section>
+
+<section class="full" style="position: relative; min-height: 740px; display: flex; align-items: flex-start; justify-content: center; background: #2B2825">
+<img src="assets/images/showroom.jpg" alt="따뜻한 조명 아래 의자들이 놓인 Repose 쇼룸" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+<div style="position: absolute; inset: 0; background: rgba(58, 40, 26, .58)"></div>
+<div class="cell" style="position: relative; padding: 112px 80px 80px; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center; color: #F7F3EC">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif KR', serif; font-weight: 400; font-size: clamp(28px, 3.1vw, 44px); line-height: 1.35; color: #F7F3EC; text-wrap: balance">어떤 의자가 맞을지 고민된다면,<br> 쇼룸에서 함께 골라 드립니다.</h2><a class="btn" href="visit.html" style="display: inline-block; background: #A8844F; color: #1F1B18; font-weight: 600; line-height: 52px; padding: 0 28px; margin-top: 16px">Book a Consultation</a>
+</div>
+</section>
+</main>
+
+<footer class="foot" style="padding: 80px 80px 48px; background: #4A3728; color: #F7F3EC; font-size: 15px">
+<div style="max-width: 1280px; margin: 0 auto">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 40px 24px">
+<div><p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 36px; font-weight: 600; line-height: 1.1">Repose</p><p style="margin: 8px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 20px">Rest, beautifully.</p></div>
+<nav aria-label="푸터 메뉴" style="display: flex; flex-direction: column; align-items: flex-start"><a href="story.html" style="color: #F7F3EC; line-height: 44px">Story</a><a href="collections.html" style="color: #F7F3EC; line-height: 44px">Collections</a><a href="visit.html" style="color: #F7F3EC; line-height: 44px">Visit</a></nav>
+<div style="line-height: 44px"><p style="margin: 0">서울시 강남구 ○○로 12</p><p style="margin: 0">화~일 11:00~19:00</p></div>
+<div style="display: flex; flex-direction: column; align-items: flex-start"><a href="https://www.instagram.com/" style="color: #F7F3EC; line-height: 44px">인스타그램</a><a href="https://pf.kakao.com/" style="color: #F7F3EC; line-height: 44px">카카오톡</a></div>
+</div>
+<p style="margin: 64px 0 0; padding-top: 24px; border-top: 1px solid rgba(184, 169, 154, .5); font-size: 14px">© Repose</p>
+</div>
+</footer>
+<div class="mob" style="position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: #A8844F"><a href="visit.html" style="flex: 1; text-align: center; color: #1F1B18; font-weight: 600; line-height: 56px">Book a Visit</a></div>
+
+</div>
+</body>
+</html>

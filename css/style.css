@@ -1,0 +1,22 @@
+@font-face{font-family:'Pretendard';src:url('../assets/fonts/pretendard-variable.woff2') format('woff2');font-weight:45 920;font-display:swap}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+/* Figma 변수 color/bg/default */
+:root{--color-bg-default:#E3D8CF}
+body{margin:0;background:var(--color-bg-default)}
+a{color:#77592F;text-decoration:none}a:hover{color:#4A3728}
+h1,h2,h3,p{word-break:keep-all;overflow-wrap:break-word}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #A8844F;outline-offset:2px}
+.btn{transition:transform .2s}.btn:active{transform:scale(.95)}
+.mob{display:none!important}
+@media (max-width:833px){.two{grid-template-columns:minmax(0,1fr)!important}.desk{display:none!important}.mob{display:flex!important}.pad{padding:48px 20px!important}.cell{padding:48px 20px!important}.bar{padding:0 20px!important}.foot{padding:48px 20px 112px!important}.first{order:-1}.top{padding:112px 20px 64px!important}.map{height:270px!important}main br{display:none}.full{min-height:0!important}
+.swipe{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:-20px;padding-right:20px}.swipe>*{flex:0 0 78%;scroll-snap-align:start}}
+.pick{transition:background .3s}.pick:hover{background:#EDE5D8!important}.pick:active{background:#EDE5D8!important}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+.mob[hidden],[hidden]{display:none!important}
+.site-header{background:transparent;color:var(--ink)}
+.site-header.solid{background:var(--color-bg-default);color:var(--ink-solid)}
+.chip{background:var(--color-bg-default);color:#2B2825}
+.chip:has(input:checked){background:#4A3728;color:#F7F3EC}
+/* 히어로 문구: 1440px 화면에서 32px 두 줄, 화면 폭에 비례. 오른쪽 끝이 의자 바로 옆 */
+.hero-copy{position:absolute;right:calc(50% + max(15.28vw,174px));top:50%;margin:0;white-space:nowrap;font-family:'Inria Serif',serif;font-style:italic;font-weight:700;font-size:2.222vw;line-height:1.2;text-align:left;color:#FFF;text-shadow:0 1px 12px rgba(43,40,37,.55)}
+@media (max-width:833px){.hero-copy{left:20px;right:20px;top:auto;bottom:104px;max-width:9.9em;margin:0 auto;white-space:normal;font-size:20px;text-align:center}}
